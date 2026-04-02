@@ -1,0 +1,130 @@
+.gblCityBox .gblCityBody {
+    display: block;
+    max-height: calc(100vh - 200px);
+    overflow: hidden;
+    overflow-y: auto;
+}
+.gblCityBox .gblCityBody .box {
+    padding: 15px 15px 0;
+    display: flex;
+}
+.gblCityBox .gblCityBody .gblSearchBox {
+    padding: 15px 15px 5px;
+    display: block;
+    width: 100%;
+    position: relative;
+}
+.gblCityBox .gblCityBody .topCitiesBoxx {
+    padding: 5px 15px 0;
+    display: block;
+    overflow: hidden;
+}
+.gblCityBox .gblCityBody .allCitiesBoxx {
+    padding: 5px 15px 10px;
+    display: block;
+    overflow: hidden;
+}
+.gblCityBox .gblCityBody .topCitiesBoxx ul li {
+    margin: 2px;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    float: left;
+    width: calc(33% - 4px);
+    border: solid 1px #e3e3e3;
+    border-radius: 8px;
+    height: 60px;
+}
+.gblCityBox .gblCityBody .topCitiesBoxx ul li a {
+    padding: 5px 2px;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.gblCityBox .gblCityBody .gblSearchBox .gblSearch {
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+}
+.gblCityBox .gblCityBody .gblSearchBox .gblSearch .formGroup .icon-search {
+    font-size: 17px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}
+.gblCityBox .gblHeader {
+    padding: 12px 15px 13px;
+    background: #fff;
+    display: none;
+    overflow: hidden;
+    box-shadow: 0 3px 6px 0 #00000012;
+}
+.gblCityBox.active {
+    display: block;
+    position: fixed!important;
+    background: #fff;
+}
+.text_red{
+    color:rgb(209, 8, 8) !important;
+}
+.text_green{
+    color:#09cf2a !important;
+}
+.text_blue{
+    color:#4324cc !important;
+}
+	.firstHeading{
+		font-size: 17px;
+		color: #e24b15;
+		font-weight: bold;
+		font-family: 'Nunito';
+	}
+	.bodycontent{
+		width: 400px;
+	}
+	.a_tag{
+		color: #091eae !important;
+	}
+	.front_nav{
+		height: 20em;
+		line-height: 2em;
+		border: 1px solid #ccc;
+		margin: 0;
+		overflow: scroll;
+		overflow-x: hidden;
+		width: 97%;
+		padding: 10px;
+	}
+	.front_li{
+		background: beige;
+		padding-left: 10px;
+		position: relative;
+		margin: 0 0 5px 0;
+		cursor: pointer;
+	}
+    .pb-pd-20{
+        padding: 58px !important;
+    }
+    .reraBox{
+        margin: 20px 0 0;
+        padding: 0;
+        width: 100%;
+        display: flex;
+        display: -webkit-flex;
+    }
+    .reraBox li {
+        padding: 5px 12px;
+        margin: 0 10px 15px 0;
+        display: inline-block;
+        font-size: 13px;
+        background: #fff;
+        color: #333;
+        border: 1px solid #e3e3e3;
+        border-radius: 5px;
+        float: left;
+        max-width: 100%;
+        overflow: hidden;
+    }

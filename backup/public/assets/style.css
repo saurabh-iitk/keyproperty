@@ -1,0 +1,31 @@
+@font-face {
+  font-family: 'nuosusil';
+  font-style: normal;
+  font-weight: 500;
+  src: url('fonts/nuosusil.ttf');
+}
+@font-face {
+  font-family: 'kaushan';
+  font-style: normal;
+  font-weight: 500;
+  src: url('fonts/kaushan.ttf');
+}
+@font-face {
+  font-family: 'philosper';
+  font-style: normal;
+  font-weight: 500;
+  color: yellowgreen;
+  src: url('fonts/philosper.ttf');
+}
+.toppad10{
+  padding-top: 10px;
+  float: right;
+}
+.heading_txt{
+  font-family: 'philosper';
+  font-size: 19px;
+  color: #000;
+}
+a{
+  cursor: pointer;
+}
